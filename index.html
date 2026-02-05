@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="progressSimulator.css">
+</head>
+
+<body>
+  
+   <!-- <div class="app">
+    <section class="card" id="detailsSection">
+      <h1>Welcome 👋</h1>
+      <p class="subtitle">Enter your details to start</p>
+
+      <label>Name</label>
+      <input type="text" id="name" placeholder="Your name">
+
+      <label>Email</label>
+      <input type="email" id="email" placeholder="you@example.com">
+
+      <button id="continueBtn">Continue</button>
+    </section> -->
+
+
+  <div class="simulator">
+    <h1>Skill Progress Simulator</h1>
+    <label>Choose Skill</label>
+    <select id="skill">
+      <option value="" disabled selected>Select a skill</option>
+      <option value="javascript">JavaScript</option>
+      <option value="css">CSS</option>
+      <option value="python">Python</option>
+    </select>
+
+    <label>Hours per day</label>
+    <input type="number" id="hours" placeholder="e.g. 1.5">
+    <span id="hoursError">Hours per day cannot be more than 24.</span>
+
+
+    <label>Days per week</label>
+    <input type="number" id="days" placeholder="e.g. 5" min="1" max="7">
+    <span id="daysError">Days per week cannot be more than 7.</span>
+
+    <label>Total weeks</label>
+    <input type="number" id="weeks" placeholder="e.g. 12">
+
+    <button id="simulate">Simulate Progress</button>
+
+    <div class="result" id="result">
+      <div class="progress-wrapper">
+        <div class="progress-bar">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+        <p class="progress-text" id="progressText"></p>
+      </div>
+      <div class="result-text" id="resultText"></div>
+    </div>
+
+  </div>
+
+  <script src="progressSimulator.js"></script>
+
+</body>
+
+</html>
